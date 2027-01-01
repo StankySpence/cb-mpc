@@ -1,8 +1,6 @@
 module github.com/coinbase/cb-mpc/demo-go-ecdsa-mpc-with-backup
 
-go 1.24.0
-
-toolchain go1.24.2
+go 1.25.0
 
 replace github.com/coinbase/cb-mpc/demos-go/cb-mpc-go => ../../cb-mpc-go
 
@@ -14,5 +12,5 @@ require (
 
 require (
 	github.com/decred/dcrd/dcrec/secp256k1/v4 v4.0.1 // indirect
-	golang.org/x/crypto v0.45.0
+	golang.org/x/crypto v0.52.0
 )
